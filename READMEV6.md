@@ -9,7 +9,7 @@ Esta **versión 6** representa la evolución arquitectónica del proyecto origin
 
 ##  Características principales
 
-* **Cero `if` y cero `else`** en todo el proyecto, ya que fue una de las causas por las cuales reinicimos el proyecto varias veces.
+* **Cero `if` y cero `else`** en todo el proyecto, ya que fue una de las causas por las cuales rehicimos el proyecto varias veces.
 
 * **Principio *Tell, Don't Ask*:** los objetos no consultan el estado interno de otros para decidir qué hacer; delegan la validación y ejecución al objeto que ya posee los datos.
 
